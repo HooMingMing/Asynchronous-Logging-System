@@ -1,0 +1,10 @@
+[INFO] Starting application...
+[INFO] User 42 performed login in 3.5 seconds
+[DEBUG] Hello World
+[WARNING] This is a message without any placeholders
+[ERROR] Multiple placeholders : 1,2,3
+[INFO] Starting application...
+[INFO] User 42 performed login in 3.5 seconds
+[DEBUG] Hello World
+[WARNING] This is a message without any placeholders
+[ERROR] Multiple placeholders : 1,2,3
